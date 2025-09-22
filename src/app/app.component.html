@@ -1,0 +1,49 @@
+<ion-app mode="md">
+  <ion-split-pane contentId="main-content">
+    <ion-menu contentId="main-content" type="overlay">
+      <ion-content>
+        <ion-list id="inbox-list">
+          <ion-row class="ion-align-items-center">
+            <ion-col size="6" style="display: flex; justify-content: center;">
+              <ion-img src="/assets/imagenes/logo.png" style="width: 125px;height: 125px;"></ion-img>
+            </ion-col>
+            <ion-col size="6" style="padding-top: 2rem;margin-left: 0!important;">
+              <ion-list-header style="color: #fff;">akokitsa</ion-list-header>
+              <ion-note style="color: #fff;">Diseño & Desarrollo Web</ion-note>
+            </ion-col>
+          </ion-row>
+          
+
+          <ion-menu-toggle auto-hide="false" *ngFor="let p of appPages; let i = index">
+            <ion-item routerDirection="root" [routerLink]="[p.url]" lines="none" detail="false" routerLinkActive="selected" style="--color-activated: #FFC40A;">
+              <ion-icon aria-hidden="true" slot="start" [ios]="p.icon + '-outline'" [md]="p.icon + '-sharp'"></ion-icon>
+              <ion-label>{{ p.title }}</ion-label>
+            </ion-item>
+          </ion-menu-toggle>
+        </ion-list>
+      
+        <ion-row style="display: flex; justify-content: center;margin-top: .5rem;">
+          <ion-col size="3" style="display: flex; justify-content: center;">
+            <ion-button href="https://www.instagram.com/akokitsa/" target="_blank">
+              <ion-icon slot="icon-only" name="logo-instagram" style="padding: 1rem 0; font-size: 23px;"></ion-icon>
+            </ion-button>
+          </ion-col>
+          <ion-col size="3" style="display: flex; justify-content: center;">
+            <ion-button href="https://www.facebook.com/people/Akokitsa/100093565017755/" target="_blank">
+              <ion-icon slot="icon-only" name="logo-facebook" style="padding: 1rem 0; font-size: 23px;"></ion-icon>
+            </ion-button>
+          </ion-col>
+          <ion-col size="3" style="display: flex; justify-content: center;">
+            <ion-button href="https://akokitsa.utcv-tievnd.com" target="_blank">
+              <ion-icon slot="icon-only" name="globe" style="padding: 1rem 0; font-size: 23px;"></ion-icon>
+            </ion-button> 
+          </ion-col>
+        </ion-row>
+
+        
+
+      </ion-content>
+    </ion-menu>
+    <ion-router-outlet id="main-content"></ion-router-outlet>
+  </ion-split-pane>
+</ion-app>

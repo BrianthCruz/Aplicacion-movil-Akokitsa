@@ -1,0 +1,81 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start" style="color: #341C48;
+    background-color: #FFC40A; margin: 0; position: absolute;">
+      <ion-menu-button></ion-menu-button>
+    </ion-buttons> 
+    <ion-title class="ion-text-center" style="color: #341C48;
+    background-color: #FFC40A; padding: 1.1rem;font-weight: bold;">Inicio</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-header collapse="condense">
+    <ion-toolbar>
+      <ion-title size="large">Inicio</ion-title>
+    </ion-toolbar>
+  </ion-header>
+  <div class="ion-text-center">
+        <div class="ion-padding-end ion-padding-start">
+          <h2 style="font-size: 30px; margin-top: 2rem; font-weight:700;
+          color: #341C48;">Nosotros encontramos tu identidad</h2>
+          <h2 style="font-size: 30px; margin-top: 2rem; font-weight:700;
+          color: #341C48;">¡akokitsate ya!</h2>
+        </div>
+  </div>
+  <ion-img src="/assets/imagenes/imgServicios.png" style="margin-top: 1.5rem;"
+      ></ion-img>
+  
+  <div>
+    <div class="ion-text-center" style="padding: 1rem .5rem;">
+      <div style="margin-top: 1rem; background-color: #FDA12B;border-radius:1rem;padding: 1rem;">
+        <h2 style="margin: 0; color: #fff;">¿Cómo armar tu paquete?</h2>
+        <div class="ion-text-start">
+        <h5 style="color: #fff;">1. Visita nuestro sitio web: https://akokitsa.utcv-tievnd.com.</h5>
+        <h5 style="color: #fff;">2. Dirigete a la pestaña de servicios.</h5>
+        <h5 style="color: #fff;">3. Lee con atención todos los servicios que le ofrecemos.</h5>
+        <h5 style="color: #fff;">4. Una vez elegido los adecuados para ti, de click en el botón ¨Akokitsate ya¨.</h5>
+        <h5 style="color: #fff;">5. Manda un mensaje con todos los servicios elegidos y tu paquete sera cotizado.</h5>
+        <div style="display: flex;justify-content: center;align-items: center;">
+          <ion-button shape="round" href="https://akokitsa.utcv-tievnd.com/" target="_blank" style="font-weight: bold;">Sitio web</ion-button>
+        </div>
+      </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="ion-text-center">
+    <div class="ion-padding-end ion-padding-start">
+      <h2 style="font-size: 30px; margin-top: 2rem; font-weight:700;
+      color: #341C48;margin-bottom: 0;">Conoce los integrantes de akokitsa</h2>
+    </div>
+  </div>
+<div style="padding: 1rem .5rem;">
+  <swiper-container [loop]="true" [pagination]="true">
+    <swiper-slide>
+      <ion-img src="/assets/imagenes/iran.png"></ion-img>
+      <p>Irán Michelle Niño Reyes</p>
+    </swiper-slide>
+    <swiper-slide>
+      <ion-img src="/assets/imagenes/dani.png"></ion-img>
+      <p>Daniela Bermejo Álvarez</p>
+    </swiper-slide>
+    <swiper-slide>
+      <ion-img src="/assets/imagenes/sara.png" ></ion-img>
+      <p>Perla Sarahí Tinoco Lemus</p>
+    </swiper-slide>
+    <swiper-slide><ion-img src="/assets/imagenes/brian.png"></ion-img>
+      <p>Brian Anthony Cruz</p>
+    </swiper-slide>
+    <swiper-slide>
+      <ion-img src="/assets/imagenes/isaac.png"></ion-img>
+      <p>Isaac García Gonzalez</p>
+    </swiper-slide>
+    <swiper-slide>
+      <ion-img src="/assets/imagenes/ibra.png"></ion-img>
+      <p>Ibrahim Fernández García</p>
+    </swiper-slide>
+  </swiper-container>
+</div>
+  
+</ion-content>

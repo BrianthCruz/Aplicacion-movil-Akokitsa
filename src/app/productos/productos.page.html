@@ -1,0 +1,43 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-buttons slot="start" style="color: #341C48;
+    background-color: #FFC40A; margin: 0; position: absolute;">
+      <ion-menu-button></ion-menu-button>
+    </ion-buttons> 
+    <ion-title class="ion-text-center" style="color: #341C48;
+    background-color: #FFC40A; padding: 1.1rem; font-weight: bold;">
+    Productos
+    </ion-title>
+  </ion-toolbar>
+</ion-header>
+<ion-content [fullscreen]="true">
+  <ion-header collapse="condense">
+    <ion-toolbar>
+      <ion-title size="large">Productos</ion-title>
+    </ion-toolbar>
+  </ion-header>
+  <ion-list class="ion-padding-start ion-padding-end ion-text-center">
+    <ion-card *ngFor="let producto of productos" style="background-color: #341C48; border-radius: 1rem;color: #fff!important;">
+      <img [src]="producto.imagen" alt="Producto">
+      <ion-card-header>
+        <ion-card-title style="color: #fff;">{{producto.nombre}}</ion-card-title>
+        <ion-card-subtitle style="color: #fff;">{{producto.descripcion}}</ion-card-subtitle>
+      </ion-card-header>
+      <ion-card-content>
+        <h1>${{producto.precioPublico}}</h1>
+        <p>Cantidad disponible: {{producto.cantidadDisponible}}</p>
+      </ion-card-content>
+    </ion-card>
+  </ion-list>
+
+  <div class="ion-text-center">
+    <div class="ion-padding-end ion-padding-start" style="margin: 1rem 0;">
+      <h2 style="font-size: 30px; font-weight:700;
+      color: #341C48;">¿Te interesa alguno?</h2>
+      <ion-button shape="round" href="https://wa.me/message/J5NZETF6LZQ2K1" target="_blank" style="font-weight: bold;">¡Akokitsate aquí!</ion-button>
+    </div>
+  </div>
+</ion-content>
+
+
+

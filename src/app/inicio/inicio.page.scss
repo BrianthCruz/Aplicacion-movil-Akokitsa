@@ -1,0 +1,38 @@
+swiper-container {
+    --swiper-pagination-bullet-inactive-color: var(--ion-color-step-200, #cccccc);
+    --swiper-pagination-color: var(--ion-color-primary, #3880ff);
+    --swiper-pagination-progressbar-bg-color: rgba(var(--ion-text-color-rgb, 0, 0, 0), 0.25);
+    --swiper-scrollbar-bg-color: rgba(var(--ion-text-color-rgb, 0, 0, 0), 0.1);
+    --swiper-scrollbar-drag-bg-color: rgba(var(--ion-text-color-rgb, 0, 0, 0), 0.5);
+  }
+  
+  swiper-slide {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  swiper-slide img {
+    width: auto;
+    max-width: 100%;
+    height: auto;
+    max-height: 100%;
+  }
+
+  swiper-slide p{
+    font-size: 18px;
+    width: 100%;
+    font-weight: bold;
+    margin: 0;
+    background-color: #FFC40A;
+    padding: 1rem;
+    color:#341C48; 
+    border-radius: .5rem;
+    position: relative;
+    bottom: 35px;
+  }
+
+  ion-button {
+    --background: #341C48;
+    color: #fff;
+  }
